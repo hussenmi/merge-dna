@@ -1,10 +1,6 @@
 # MergeDNA
 
-A PyTorch implementation of MergeDNA, a hierarchical autoencoder for DNA sequences that learns adaptive tokenization through token merging.
-
-## Paper
-
-[MergeDNA: Sequence-Context Adaptive DNA Pre-Training Model with Token Merging](https://arxiv.org/abs/2511.14806)
+A PyTorch implementation of [MergeDNA](https://arxiv.org/abs/2511.14806), a hierarchical autoencoder for DNA sequences that learns adaptive tokenization through token merging.
 
 ## Video Explanation
 A video explanation of MergeDNA can be found [here](https://youtu.be/w1qOKkX1kdg).
